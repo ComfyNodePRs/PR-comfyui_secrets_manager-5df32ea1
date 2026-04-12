@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "comfyui-nodes-dev": {
+      "source": "jimlee2048/skills",
+      "sourceType": "github",
+      "computedHash": "56373c308b57b54e5a6957228a9c9d81dcc6bee881c6aed06e2344a90be7b587"
+    }
+  }
+}
