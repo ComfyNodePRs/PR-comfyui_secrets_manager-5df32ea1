@@ -35,7 +35,7 @@ class LoadSecret(io.ComfyNode):
             category="Secrets Manager",
             description="Load and decrypt a previously stored secret.",
             inputs=[
-                io.Combo.Input("secret_name", choices=names if names else ["(none)"]),
+                io.Combo.Input("secret_name", options=names if names else ["(none)"]),
             ],
             outputs=[
                 io.String.Output("value"),
